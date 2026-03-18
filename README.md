@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Saurabh Dixit
 
-<!--
-**sau52rabh/sau52rabh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity Student | SOC Analyst Learner | SIEM | Splunk | Active Directory | Threat Detection
 
-Here are some ideas to get you started:
+About Me
+- Final year student interested in SOC / Blue Team
+- Learning SIEM, Log Analysis, Detection
+- Built SOC Lab using Splunk + Active Directory + Kali Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+- SOC Lab with Splunk SIEM
+- Active Directory Attack Simulation
+- Log Monitoring and Alert Detection
+
+Skills
+- Splunk
+- Active Directory
+- Kali Linux
+- Windows Server 2022
+- SIEM
+- Log Analysis
+- Cybersecurity
+
+Goal
+To become SOC Analyst / Security Analyst
